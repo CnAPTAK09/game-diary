@@ -1,0 +1,25 @@
+# --- Зібрані програми та тимчасові файли збірки ---
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.o
+
+# --- Дані користувача (у репозиторії є приклад sample-games.json) ---
+games.json
+*.tmp
+*.broken.bak
+
+# --- Документи, презентації, відео (не код) ---
+*.docx
+*.pptx
+*.mp4
+~$*
+Claude outputs/
+
+# --- Службові файли редакторів і Windows ---
+.vs/
+*.user
+Thumbs.db
+desktop.ini
